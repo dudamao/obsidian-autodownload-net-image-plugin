@@ -1,11 +1,10 @@
 {
-	"id": "sample-plugin",
-	"name": "Sample Plugin",
+	"id": "autodownload-net-image",
+	"name": "Auto Download Net Images",
 	"version": "1.0.0",
 	"minAppVersion": "0.15.0",
-	"description": "Demonstrates some of the capabilities of the Obsidian API.",
-	"author": "Obsidian",
-	"authorUrl": "https://obsidian.md",
-	"fundingUrl": "https://obsidian.md/pricing",
+	"description": "Automatically download network images in current note to local attachment folder and update links.",
+	"author": "dudamao",
+	"authorUrl": "https://github.com/dudamao",
 	"isDesktopOnly": false
 }
